@@ -1,0 +1,1 @@
+http://www.ibmbigdatahub.com/infographic/four-vs-big-data
