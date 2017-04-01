@@ -13,3 +13,9 @@
 
 * Arrange data into feature matrix & vector
 
+* fit the model. All the data will be passed here. If supervised, labels are also passed otherwise not.
+
+* Predict the labels of unknow data
+
+* Evaluate your model
+
