@@ -18,3 +18,6 @@
 * This limitation of perceptron can be entirely eleminated by stacking multiple perceptrons
 
 ![perceptron](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1006.png)
+
+### Multi-Layer Perceptron & Backpropagation
+![mlp](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1007.png)
