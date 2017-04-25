@@ -8,3 +8,8 @@
 
 ![Perceptron](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1004.png)
  
+* A single LTU can be used for simple linear binary classification
+* Computes linear combination of inputs, & if result is more than a threshold - it gives positive otherwise negative
+* A perceptron is single layer of LTU, with each neuron connected to all inputs.
+
+![iris](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1005.png)
