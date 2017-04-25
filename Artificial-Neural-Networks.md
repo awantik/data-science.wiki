@@ -13,3 +13,8 @@
 * A perceptron is single layer of LTU, with each neuron connected to all inputs.
 
 ![iris](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1005.png)
+
+* Perceptron do not output class probalility, they just make hard prediction.
+* This limitation of perceptron can be entirely eleminated by stacking multiple perceptrons
+
+![perceptron](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1006.png)
